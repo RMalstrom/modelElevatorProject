@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FormSpecification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>iLogicBrowserUiFormSpecification</Name>
+  <Guid>084acd5c-b806-4ab1-804a-713f637e6f0e</Guid>
+  <Items>
+    <UiElementSpec xsi:type="FormButtonControlSpec">
+      <Name>Form 1</Name>
+      <Guid>bccd1a24-1bfd-46da-a35c-e4cdb2bed113</Guid>
+      <Image>
+        <BitmapByteArray />
+      </Image>
+      <TextVisible>true</TextVisible>
+    </UiElementSpec>
+  </Items>
+  <StyleAndSkinName>
+    <StyleName>Default</StyleName>
+  </StyleAndSkinName>
+  <AllowCustomization>false</AllowCustomization>
+  <PredefinedButtons>None</PredefinedButtons>
+  <Modal>false</Modal>
+  <IsLauncherPage>true</IsLauncherPage>
+</FormSpecification>
